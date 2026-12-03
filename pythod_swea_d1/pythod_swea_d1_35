@@ -1,0 +1,14 @@
+# [파이썬 프로그래밍 기초(2) 파이썬의 기본 응용] 5. 객체지향 5
+
+class Rectangle:
+    def __init__(self, w, h):
+        self.w = w
+        self.h = h
+
+    def total_rectangle(self):
+        return (self.w * self.h)
+
+
+rectangle = Rectangle(5, 4)
+
+print(f'사각형의 면적: {rectangle.total_rectangle()}')

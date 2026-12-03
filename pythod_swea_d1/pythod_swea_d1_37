@@ -1,0 +1,15 @@
+# [파이썬 프로그래밍 기초(1) 파이썬의 기본 구조와 기초 문법] 6. 흐름과 제어 - If 8
+
+N = 300
+
+for n in range(100, N+1):
+    arr = str(n)
+
+    for i in range(3):
+        if int(arr[i]) % 2 != 0:
+            break
+    else:
+        if n + 12 < N:
+            print(n, end=',')
+        else:
+            print(n)
