@@ -1,0 +1,7 @@
+# [파이썬 프로그래밍 기초(2) 파이썬의 기본 응용] 4. 문자열 2
+
+alpha = list(map(str, input().split()))
+
+for i in range(len(alpha), 0, -1):
+    alpha[i-1] = alpha[i-1]
+    print(alpha[i-1], end=' ')

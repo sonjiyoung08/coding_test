@@ -1,0 +1,9 @@
+# [파이썬 프로그래밍 기초(2) 파이썬의 기본 응용] 4. 문자열 1
+
+alpha = input()
+
+chalpha = alpha[::-1]
+
+if alpha == chalpha:
+    print(alpha)
+    print("입력하신 단어는 회문(Palindrome)입니다.")
